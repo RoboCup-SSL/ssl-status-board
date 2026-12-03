@@ -8,7 +8,7 @@ jobs:
   build_node:
     resource_class: medium
     docker:
-      - image: cimg/node:24.23.0@sha256:b1f0dd3dd37dc137be1503e26b1aacf5100921ffedfd4263a82e04fc0a951d5f
+      - image: cimg/node:26.14.0@sha256:6d029ba350c8d1d7087c341406f42c1955db9858d582c2c080e5fc1fa5fa68e4
     steps:
       - checkout
       - run:
